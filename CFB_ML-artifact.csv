@@ -1,0 +1,60 @@
+startDate,awayTeam,homeTeam,favored,favored_prob,implied_spread_pts,home_win_prob,neutral,conferenceGame,venue
+2025-10-14T23:00:00.000Z,New Mexico State,Liberty,Liberty,0.783,7.6,0.783,0,1,Williams Stadium (VA)
+2025-10-14T23:30:00.000Z,Arkansas State,South Alabama,South Alabama,0.68,4.4,0.68,0,1,Hancock Whitney Stadium
+2025-10-15T00:00:00.000Z,Florida International,Western Kentucky,Western Kentucky,0.969,20.5,0.969,0,1,Houchens Industries-L.T. Smith Stadium
+2025-10-15T23:00:00.000Z,Delaware,Jacksonville State,Delaware,0.724,5.8,0.276,0,1,AmFirst Stadium
+2025-10-15T23:00:00.000Z,UTEP,Sam Houston,UTEP,0.784,7.8,0.216,1,1,BBVA Compass Stadium
+2025-10-16T23:30:00.000Z,Tulsa,East Carolina,East Carolina,0.984,24.6,0.984,0,1,Dowdy-Ficklen Stadium
+2025-10-17T23:00:00.000Z,Louisville,Miami,Miami,0.935,15.9,0.935,0,1,Hard Rock Stadium
+2025-10-18T00:00:00.000Z,Nebraska,Minnesota,Nebraska,0.824,9.3,0.176,0,1,Huntington Bank Stadium
+2025-10-18T01:00:00.000Z,San José State,Utah State,Utah State,0.881,11.9,0.881,0,1,Maverik Stadium
+2025-10-18T02:30:00.000Z,North Carolina,California,California,0.932,15.6,0.932,0,1,California Memorial Stadium
+2025-10-18T16:00:00.000Z,Eastern Michigan,Miami (OH),Miami (OH),0.957,18.5,0.957,0,1,Yager Stadium
+2025-10-18T16:00:00.000Z,Army,Tulane,Tulane,0.921,14.6,0.921,0,1,Yulman Stadium
+2025-10-18T16:00:00.000Z,Central Michigan,Bowling Green,Bowling Green,0.873,11.5,0.873,0,1,Doyt L. Perry Stadium
+2025-10-18T16:00:00.000Z,Baylor,TCU,TCU,0.869,11.2,0.869,0,1,Amon G. Carter Stadium
+2025-10-18T16:00:00.000Z,Arizona,Houston,Houston,0.6,2.4,0.6,0,1,TDECU Stadium
+2025-10-18T16:00:00.000Z,LSU,Vanderbilt,LSU,0.538,1,0.462,0,1,FirstBank Stadium
+2025-10-18T16:00:00.000Z,Georgia Tech,Duke,Georgia Tech,0.557,1.4,0.443,0,1,Wallace Wade Stadium
+2025-10-18T16:00:00.000Z,UConn,Boston College,UConn,0.73,6,0.27,0,0,"Alumni Stadium (Chestnut Hill, MA)"
+2025-10-18T16:00:00.000Z,Washington,Michigan,Washington,0.837,9.8,0.163,0,1,Michigan Stadium
+2025-10-18T16:45:00.000Z,Oklahoma,South Carolina,Oklahoma,0.732,6.1,0.268,0,1,Williams-Brice Stadium
+2025-10-18T17:00:00.000Z,West Virginia,UCF,UCF,0.82,9,0.82,0,1,FBC Mortgage Stadium
+2025-10-18T18:00:00.000Z,Kent State,Toledo,Toledo,0.976,22.2,0.976,0,1,Glass Bowl
+2025-10-18T18:30:00.000Z,Buffalo,Massachusetts,Buffalo,0.926,15.1,0.074,0,1,Warren McGuirk Alumni Stadium
+2025-10-18T19:00:00.000Z,Purdue,Northwestern,Northwestern,0.678,4.4,0.678,0,1,Lanny and Sharon Martin Stadium
+2025-10-18T19:00:00.000Z,Troy,UL Monroe,Troy,0.841,10,0.159,0,1,Malone Stadium
+2025-10-18T19:30:00.000Z,Michigan State,Indiana,Indiana,0.998,38.7,0.998,0,1,"Memorial Stadium (Bloomington, IN)"
+2025-10-18T19:30:00.000Z,Northern Illinois,Ohio,Ohio,0.97,20.8,0.97,0,1,Peden Stadium
+2025-10-18T19:30:00.000Z,UTSA,North Texas,North Texas,0.942,16.6,0.942,0,1,DATCU Stadium
+2025-10-18T19:30:00.000Z,UNLV,Boise State,Boise State,0.916,14.3,0.916,0,1,Albertsons Stadium
+2025-10-18T19:30:00.000Z,Texas State,Marshall,Marshall,0.769,7.1,0.769,0,1,Joan C. Edwards Stadium
+2025-10-18T19:30:00.000Z,SMU,Clemson,Clemson,0.731,5.9,0.731,0,1,"Memorial Stadium (Clemson, SC)"
+2025-10-18T19:30:00.000Z,Ole Miss,Georgia,Georgia,0.615,2.7,0.615,0,1,Sanford Stadium
+2025-10-18T19:30:00.000Z,Wyoming,Air Force,Air Force,0.578,1.8,0.578,0,1,Falcon Stadium
+2025-10-18T19:30:00.000Z,Coastal Carolina,App State,App State,0.522,0.5,0.522,0,1,Kidd Brewer Stadium
+2025-10-18T19:30:00.000Z,Akron,Ball State,Akron,0.512,0.4,0.488,0,1,Scheumann Stadium
+2025-10-18T19:30:00.000Z,Old Dominion,James Madison,Old Dominion,0.787,7.9,0.213,0,1,Bridgeforth Stadium
+2025-10-18T19:30:00.000Z,Texas A&M,Arkansas,Texas A&M,0.867,11.2,0.133,0,1,Razorback Stadium
+2025-10-18T19:30:00.000Z,Temple,Charlotte,Temple,0.976,22.1,0.024,0,1,Jerry Richardson Stadium
+2025-10-18T19:30:00.000Z,Ohio State,Wisconsin,Ohio State,0.997,35.8,0.003,0,1,Camp Randall Stadium
+2025-10-18T20:00:00.000Z,Texas Tech,Arizona State,Texas Tech,0.977,22.5,0.023,0,1,Mountain America Stadium
+2025-10-18T20:00:00.000Z,Memphis,UAB,Memphis,0.991,28.1,0.009,0,1,Protective Stadium
+2025-10-18T20:15:00.000Z,Mississippi State,Florida,Florida,0.82,9,0.82,0,1,Ben Hill Griffin Stadium
+2025-10-18T21:00:00.000Z,Southern Miss,Louisiana,Southern Miss,0.843,10.1,0.157,0,1,Cajun Field
+2025-10-18T22:30:00.000Z,Washington State,Virginia,Virginia,0.96,19,0.96,0,0,Scott Stadium
+2025-10-18T22:30:00.000Z,Oregon,Rutgers,Oregon,0.941,16.6,0.059,0,1,SHI Stadium
+2025-10-18T23:00:00.000Z,Georgia State,Georgia Southern,Georgia Southern,0.741,6.2,0.741,0,1,Allen E. Paulson Stadium
+2025-10-18T23:00:00.000Z,Hawai'i,Colorado State,Colorado State,0.701,5,0.701,0,1,Canvas Stadium
+2025-10-18T23:00:00.000Z,Penn State,Iowa,Iowa,0.646,3.5,0.646,0,1,Kinnick Stadium
+2025-10-18T23:00:00.000Z,Maryland,UCLA,Maryland,0.77,7.3,0.23,0,1,Rose Bowl
+2025-10-18T23:00:00.000Z,Texas,Kentucky,Texas,0.903,13.4,0.097,0,1,Kroger Field
+2025-10-18T23:30:00.000Z,Florida Atlantic,South Florida,South Florida,0.998,37.5,0.998,0,1,Raymond James Stadium
+2025-10-18T23:30:00.000Z,USC,Notre Dame,Notre Dame,0.947,17.2,0.947,0,0,Notre Dame Stadium
+2025-10-18T23:30:00.000Z,Tennessee,Alabama,Alabama,0.756,6.7,0.756,0,1,Bryant-Denny Stadium
+2025-10-18T23:30:00.000Z,Pittsburgh,Syracuse,Pittsburgh,0.756,6.8,0.244,0,1,JMA Wireless Dome
+2025-10-18T23:45:00.000Z,Missouri,Auburn,Missouri,0.654,3.9,0.346,0,1,Jordan-Hare Stadium
+2025-10-19T00:00:00.000Z,Utah,BYU,Utah,0.715,5.6,0.285,0,1,LaVell Edwards Stadium
+2025-10-19T00:00:00.000Z,Cincinnati,Oklahoma State,Cincinnati,0.995,31.9,0.005,0,1,Boone Pickens Stadium
+2025-10-19T01:45:00.000Z,Nevada,New Mexico,New Mexico,0.971,21,0.971,0,1,University Stadium (NM)
+2025-10-19T02:30:00.000Z,Florida State,Stanford,Florida State,0.99,27.7,0.01,0,1,Stanford Stadium
